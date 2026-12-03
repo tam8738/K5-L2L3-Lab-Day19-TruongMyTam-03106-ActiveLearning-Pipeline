@@ -115,7 +115,6 @@
     <box label="pedestrian" xtl="243.00" ytl="150.00" xbr="254.00" ybr="177.00" occluded="0" z_order="0" />
     <box label="pedestrian" xtl="264.00" ytl="149.00" xbr="273.00" ybr="178.00" occluded="0" z_order="0" />
     <box label="car" xtl="259.00" ytl="146.00" xbr="267.00" ybr="174.00" occluded="0" z_order="0" />
-    <box label="pedestrian" xtl="435.00" ytl="121.00" xbr="466.00" ybr="185.00" occluded="0" z_order="0" />
     <box label="car" xtl="311.00" ytl="147.00" xbr="358.00" ybr="166.00" occluded="0" z_order="0" />
   </image>
   <image id="26" name="d19_266.jpg" width="480" height="300">
